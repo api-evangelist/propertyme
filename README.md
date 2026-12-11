@@ -103,7 +103,39 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Propertyme Agentic Access](https://apis.io/agentic-access/propertyme/propertyme-agentic-access/)
+- [PropertyMe Agentic Access](https://apis.io/agentic-access/propertyme/propertyme-agentic-access/)
+
+#### JSON Schema (21)
+
+The data models the API reads and writes.
+
+- [ChangedInspectionData](https://apis.io/schemas/propertyme/propertyme-changed-inspection-data/)
+- [ContactGridData](https://apis.io/schemas/propertyme/propertyme-contact-grid-data/)
+- [CustomerMemberData](https://apis.io/schemas/propertyme/propertyme-customer-member-data/)
+- [DashboardResponse](https://apis.io/schemas/propertyme/propertyme-dashboard-response/)
+- [DisconnectResponse](https://apis.io/schemas/propertyme/propertyme-disconnect-response/)
+- [FinancialResponse](https://apis.io/schemas/propertyme/propertyme-financial-response/)
+- [IntegratorJobTaskV2QueryData](https://apis.io/schemas/propertyme/propertyme-integrator-job-task-v2-query-data/)
+- [JobTaskQueryData](https://apis.io/schemas/propertyme/propertyme-job-task-query-data/)
+- [JobTaskV2QueryData](https://apis.io/schemas/propertyme/propertyme-job-task-v2-query-data/)
+- [LotsQueryData](https://apis.io/schemas/propertyme/propertyme-lots-query-data/)
+- [MobContactData](https://apis.io/schemas/propertyme/propertyme-mob-contact-data/)
+- [MobJobTaskQueryData](https://apis.io/schemas/propertyme/propertyme-mob-job-task-query-data/)
+- [MobLotGridData](https://apis.io/schemas/propertyme/propertyme-mob-lot-grid-data/)
+- [OwnerQueryData](https://apis.io/schemas/propertyme/propertyme-owner-query-data/)
+- [QueryDocumentData](https://apis.io/schemas/propertyme/propertyme-query-document-data/)
+- [QuerySuppliersResponse](https://apis.io/schemas/propertyme/propertyme-query-suppliers-response/)
+- [RentalLotQueryData](https://apis.io/schemas/propertyme/propertyme-rental-lot-query-data/)
+- [SalePropertyQueryData](https://apis.io/schemas/propertyme/propertyme-sale-property-query-data/)
+- [TaskQueryData](https://apis.io/schemas/propertyme/propertyme-task-query-data/)
+- [TenancyApiData](https://apis.io/schemas/propertyme/propertyme-tenancy-api-data/)
+- [TenancyBalanceData](https://apis.io/schemas/propertyme/propertyme-tenancy-balance-data/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Propertyme Context](https://apis.io/jsonld/propertyme/propertyme-context/)
 
 #### Collections (1)
 
@@ -115,20 +147,39 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Propertyme Openapi Overlay](https://apis.io/overlays/propertyme/propertyme-openapi-overlay/)
+- [PropertyMe Openapi Overlay](https://apis.io/overlays/propertyme/propertyme-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PropertyMe API Rules](https://apis.io/rules/propertyme/propertyme-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Propertyme Authentication](https://apis.io/security/propertyme/propertyme-authentication/)
-- [Propertyme Domain Security](https://apis.io/security/propertyme/propertyme-domain-security/)
+- [PropertyMe Authentication](https://apis.io/security/propertyme/propertyme-authentication/)
+- [PropertyMe Domain Security](https://apis.io/security/propertyme/propertyme-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Propertyme Scopes](https://apis.io/scopes/propertyme/propertyme-scopes/)
+- [PropertyMe Scopes](https://apis.io/scopes/propertyme/propertyme-scopes/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [PropertyMe Plans Pricing](https://apis.io/plans/propertyme/propertyme-plans-pricing/)
+- [PropertyMe Price Estimates](https://apis.io/plans/propertyme/propertyme-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [PropertyMe Finops](https://apis.io/finops/propertyme/propertyme-finops/)
 
 ## Where to find this API
 
@@ -149,18 +200,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 49.1 |
-| Contract governance | 4.5 |
-| Operational transparency | 28.9 |
+| Contract quality | 59.2 |
+| Contract governance | 18.2 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 37.5 |
-| Access clarity | 44.7 |
+| Access clarity | 83.0 |
 
-**Agent readiness 22.6** — agent-aware
+**Agent readiness 22.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,6 +236,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 31.3** — Payments
 
